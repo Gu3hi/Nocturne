@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T17:14:02Z",
+  "title": "眠屿设计规范",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "墨黑",
+        "tonalRamp": [
+          "oklch(15% 0.0053 271)",
+          "oklch(26% 0.0098 271)",
+          "oklch(38% 0.0120 271)",
+          "oklch(49% 0.0140 271)",
+          "oklch(61% 0.0140 271)",
+          "oklch(72% 0.0120 271)",
+          "oklch(84% 0.0091 271)",
+          "oklch(95% 0.0035 271)"
+        ]
+      },
+      "silver": {
+        "role": "neutral",
+        "displayName": "银白",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "白",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "黑",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "status": {
+        "role": "neutral",
+        "displayName": "说明灰",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "apricot": {
+        "role": "primary",
+        "displayName": "晨杏",
+        "tonalRamp": [
+          "oklch(15% 0.0372 67)",
+          "oklch(26% 0.0686 67)",
+          "oklch(38% 0.0843 67)",
+          "oklch(49% 0.0980 67)",
+          "oklch(61% 0.0980 67)",
+          "oklch(72% 0.0843 67)",
+          "oklch(84% 0.0637 67)",
+          "oklch(95% 0.0245 67)"
+        ]
+      },
+      "night": {
+        "role": "secondary",
+        "displayName": "星光蓝",
+        "tonalRamp": [
+          "oklch(15% 0.0304 272)",
+          "oklch(26% 0.0560 272)",
+          "oklch(38% 0.0688 272)",
+          "oklch(49% 0.0800 272)",
+          "oklch(61% 0.0800 272)",
+          "oklch(72% 0.0688 272)",
+          "oklch(84% 0.0520 272)",
+          "oklch(95% 0.0200 272)"
+        ]
+      },
+      "dawn": {
+        "role": "secondary",
+        "displayName": "晨光金",
+        "tonalRamp": [
+          "oklch(15% 0.0452 71)",
+          "oklch(26% 0.0833 71)",
+          "oklch(38% 0.1023 71)",
+          "oklch(49% 0.1190 71)",
+          "oklch(61% 0.1190 71)",
+          "oklch(72% 0.1023 71)",
+          "oklch(84% 0.0774 71)",
+          "oklch(95% 0.0297 71)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "scene": {
+        "displayName": "声景名",
+        "purpose": "SwiftUI title，中等字重"
+      },
+      "time": {
+        "displayName": "起床时间",
+        "purpose": "SwiftUI title，等宽数字"
+      },
+      "heading": {
+        "displayName": "页头",
+        "purpose": "SwiftUI headline，居中"
+      }
+    },
+    "motion": [
+      {
+        "name": "scene",
+        "value": "ease-in-out 350ms",
+        "purpose": "声景名淡入淡出"
+      },
+      {
+        "name": "sky",
+        "value": "1/18 s",
+        "purpose": "星空最短刷新间隔，后台、暂停或减弱动态效果时停止"
+      },
+      {
+        "name": "dawn",
+        "value": "x²(3 − 2x)",
+        "purpose": "按渐强时间进度计算光色与音乐变化"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-height",
+        "value": "< 700pt"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "播放",
+      "kind": "button",
+      "refersTo": "play",
+      "description": "常规高度",
+      "html": "<div class=\"ds-night\"><button class=\"ds-play\" aria-label=\"播放\"><svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M4 2Q4 0 6 1L22 11Q24 12 22 13L6 23Q4 24 4 22Z\"/></svg></button></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-play{display:grid;place-items:center;border:none;border-radius:50%;width:88px;height:88px;background:#f2f2f2;color:black}.ds-play:hover{opacity:.9}.ds-play:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-play:active{opacity:.62}"
+    },
+    {
+      "name": "暂停",
+      "kind": "button",
+      "refersTo": "play-compact",
+      "description": "紧凑高度播放中",
+      "html": "<div class=\"ds-night\"><button class=\"ds-play-compact\" aria-label=\"暂停\"><svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M4 2H10V22H4ZM14 2H20V22H14Z\"/></svg></button></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-play-compact{display:grid;place-items:center;border:none;border-radius:50%;width:76px;height:76px;background:#f2f2f2;color:black}.ds-play-compact:hover{opacity:.9}.ds-play-compact:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-play-compact:active{opacity:.62}"
+    },
+    {
+      "name": "下一个声景",
+      "kind": "button",
+      "refersTo": "scene-switch",
+      "description": "循环切换声景",
+      "html": "<div class=\"ds-night\"><button class=\"ds-scene-switch\" aria-label=\"下一个声景\"><svg width=\"27\" height=\"27\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M4 5L16 12L4 19ZM17 5H20V19H17Z\"/></svg></button></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-scene-switch{display:grid;place-items:center;border:none;border-radius:50%;width:48px;height:48px;background:none;color:white}.ds-scene-switch:hover{opacity:.9}.ds-scene-switch:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-scene-switch:active{opacity:.62}"
+    },
+    {
+      "name": "位置点",
+      "kind": "custom",
+      "refersTo": "position-dot",
+      "description": "当前为第一个声景",
+      "html": "<div class=\"ds-night\"><div class=\"ds-position-dot\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-position-dot{display:flex;gap:8px}.ds-position-dot i{width:5px;height:5px;border-radius:50%;background:white;opacity:.28}.ds-position-dot i:first-child{opacity:.95}"
+    },
+    {
+      "name": "渐强唤醒",
+      "kind": "button",
+      "refersTo": "wake-row",
+      "description": "播放前的唤醒设置入口",
+      "html": "<div class=\"ds-night\"><button class=\"ds-wake-row\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" stroke=\"#ffc98f\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M2 17H22M6 20H18M6 17A6 6 0 0 1 18 17M12 8V2M9 5L12 2L15 5M3 9L6 12M21 9L18 12\"/></svg><span>渐强唤醒<small>播放后开启 · 提前 15 分钟</small></span><time>07:30</time><svg width=\"9\" height=\"16\" viewBox=\"0 0 9 16\" stroke=\"#aaa\" fill=\"none\" stroke-width=\"2\"><path d=\"M1 1L8 8L1 15\"/></svg></button></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-wake-row{display:flex;align-items:center;gap:13px;width:100%;border:0;border-top:1px solid #ffffff26;background:none;color:white;padding:18px 0;text-align:left;font:600 17px system-ui}.ds-wake-row small{display:block;margin-top:5px;color:#adadad;font:15px system-ui}.ds-wake-row time{margin-left:auto;font:300 28px system-ui;font-variant-numeric:tabular-nums}.ds-wake-row:hover{opacity:.9}.ds-wake-row:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-wake-row:active{opacity:.62}"
+    },
+    {
+      "name": "海浪滑杆",
+      "kind": "input",
+      "refersTo": "mixer-slider",
+      "description": "混音声部",
+      "html": "<div class=\"ds-night\"><label class=\"ds-level\">海浪<input type=\"range\" value=\"85\" class=\"ds-mixer-slider\"><output>85%</output></label></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-level{display:flex;align-items:center;gap:8px;width:100%;font-variant-numeric:tabular-nums}.ds-mixer-slider{flex:1;min-width:0;accent-color:#ffffff}.ds-mixer-slider:hover{opacity:.9}.ds-mixer-slider:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-mixer-slider:active{opacity:.62}"
+    },
+    {
+      "name": "清晨滑杆",
+      "kind": "input",
+      "refersTo": "wake-slider",
+      "description": "清晨音量",
+      "html": "<div class=\"ds-night\"><label class=\"ds-level\">清晨<input type=\"range\" value=\"82\" class=\"ds-wake-slider\"><output>82%</output></label></div>",
+      "css": ".ds-night{display:flex;justify-content:center;align-items:center;padding:16px;background:#04050a;color:white;font:15px system-ui}.ds-level{display:flex;align-items:center;gap:8px;width:100%;font-variant-numeric:tabular-nums}.ds-wake-slider{flex:1;min-width:0;accent-color:#ffc98f}.ds-wake-slider:hover{opacity:.9}.ds-wake-slider:focus-visible{outline:2px solid #ffc98f;outline-offset:3px}.ds-wake-slider:active{opacity:.62}"
+    }
+  ],
+  "narrative": {
+    "northStar": "夜空图谱",
+    "overview": "墨色底上，月面的明暗由细密的点刻纹理构成。银色轨道从月后绕到月前，四芒星点出远近。音乐渐强时，暖光从月面向外扩散，控件保持原位。\n\n夜里最容易找到的是银白色播放键。需要调节声音或时间时，原生表单承接细节，返回后仍能从一行文字读出唤醒状态。",
+    "keyCharacteristics": [
+      "点刻月面和细线轨道",
+      "随音乐渐强变暖的星光",
+      "位置固定的播放键和可读的状态文字"
+    ],
+    "rules": [
+      {
+        "name": "The Dawn Rule",
+        "body": "晨杏表示唤醒设置，月面变暖表示渐强进度。实际播放状态同时用文字说明。",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do 保留横滑和按钮两种切换方式。",
+      "Do 在开启“减弱动态效果”时停用星空循环动画，保留文字反馈。"
+    ],
+    "donts": [
+      "Don't 把“播放后开启”写成“已开启”。",
+      "Don't 用系统闹铃图标或响铃文案表示音乐渐强。"
+    ]
+  }
+}

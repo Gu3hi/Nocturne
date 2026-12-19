@@ -1,0 +1,693 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12B4FD435978A4B107ED3976 /* WatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDFC092D02B28FB9851AB8AD /* WatchApp.swift */; };
+		18EAAAC20404D617715601BB /* Moon.png in Resources */ = {isa = PBXBuildFile; fileRef = A566C6426B65BEA3826D675E /* Moon.png */; };
+		3C6BC1A8B8E0AC8C2A57649E /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A903A7313FD6EF651F36D95 /* PlayerView.swift */; };
+		424A2556E266B5852E4A5DCF /* Sky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B443DA4749F420696B96F60 /* Sky.swift */; };
+		4C3E21DFB7016945BE6A6808 /* Guide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CE717880D8E44450982094 /* Guide.swift */; };
+		4DF631D8351439F4CB70F62E /* GuidanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7938CFE1E626E2671FA408F /* GuidanceView.swift */; };
+		6824341D065206B493538688 /* NocturneLive.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9876701ACA00AE6402026E8 /* NocturneLive.swift */; };
+		6AA56B0ED7A5E40E0BCB85A4 /* Night.swift in Sources */ = {isa = PBXBuildFile; fileRef = F89BACD846E23161C31DEA60 /* Night.swift */; };
+		6E315EFF88FE0D8E5CF71BFF /* LivePlanet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5825693325CBF85549AC825 /* LivePlanet.swift */; };
+		8141244C174659A04C178F0B /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FACD2BE9CE823B87C1DF30 /* Link.swift */; };
+		85708B9B8B306A6DB4A5AE4C /* ReplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC26142483AD0B5C7D14DA8 /* ReplayView.swift */; };
+		858AF414CA3427CE3628AABB /* PlaybackLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639CCBA0FFB8C35B40499777 /* PlaybackLog.swift */; };
+		8899A4A765DC23D17DE555F2 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC1FA4E3C1391A6846C171A1 /* Player.swift */; };
+		8C2B421DFAA6AFCF6450774E /* NocturneLive.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 865ECDB99F2749CEA3A22F38 /* NocturneLive.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		99C8C0372AD0F2AD40233B78 /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FACD2BE9CE823B87C1DF30 /* Link.swift */; };
+		9DE7AAA9100222B1F5950D1A /* Tide.c in Sources */ = {isa = PBXBuildFile; fileRef = AB6FF516A6DFB0506FC3BC17 /* Tide.c */; };
+		AABAA3A1B99E7EEB9894D9EB /* Panels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFEBF8BC1A6F6630A21F97A8 /* Panels.swift */; };
+		B2474FE71138C22EA61FA7CF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E83571A512CDD1EDA7ACEDB6 /* Foundation.framework */; };
+		C675A9851B81AEEF6AD1F116 /* PlanetActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED7498EF067AB4F6D9AEBE36 /* PlanetActivity.swift */; };
+		CDE273B3206EFA6C1F7EE1DC /* NocturneWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 4588C058EA64EC697FA263DF /* NocturneWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DB91C9D4EFA8244F9C6E0D14 /* HealthFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD0AFB61630D69BFB65700E /* HealthFeed.swift */; };
+		DC564E391484359FCE20E098 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5814FE745BC7EBD84940211F /* Assets.xcassets */; };
+		E108E79D19EC3CF9AAD0A24A /* Guide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CE717880D8E44450982094 /* Guide.swift */; };
+		E84194CE99F1284F55402B2F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 78677637B68E7CB071D224DF /* Assets.xcassets */; };
+		ED67FB7E04E6D8BA35B375B8 /* HealthFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD0AFB61630D69BFB65700E /* HealthFeed.swift */; };
+		F31B3E749C9741B30F638C47 /* PlanetActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED7498EF067AB4F6D9AEBE36 /* PlanetActivity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9E6224A60D2CE479EC12BB27 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB6DCEC476D2D1C625F8E71F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BDB73CDE7355BC75E1EAA77;
+			remoteInfo = NocturneLive;
+		};
+		D745BDCCCD4FE5893307F657 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB6DCEC476D2D1C625F8E71F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 41EC2F604DA9B361FF992A1D;
+			remoteInfo = NocturneWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		428C6A962EB79EC3C080A6B4 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				CDE273B3206EFA6C1F7EE1DC /* NocturneWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8A39CC3A0866D138A69071B /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8C2B421DFAA6AFCF6450774E /* NocturneLive.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1BC26142483AD0B5C7D14DA8 /* ReplayView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReplayView.swift; sourceTree = "<group>"; };
+		21CE717880D8E44450982094 /* Guide.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Guide.swift; sourceTree = "<group>"; };
+		287ADD016C9843EE60F58BD9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4588C058EA64EC697FA263DF /* NocturneWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NocturneWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5814FE745BC7EBD84940211F /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5B0E57AEC2AE592783910109 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		639CCBA0FFB8C35B40499777 /* PlaybackLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaybackLog.swift; sourceTree = "<group>"; };
+		67A7C9D4908F77DABEB8C31C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		6A903A7313FD6EF651F36D95 /* PlayerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		6B443DA4749F420696B96F60 /* Sky.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Sky.swift; sourceTree = "<group>"; };
+		6BD0AFB61630D69BFB65700E /* HealthFeed.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HealthFeed.swift; sourceTree = "<group>"; };
+		78677637B68E7CB071D224DF /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		865ECDB99F2749CEA3A22F38 /* NocturneLive.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NocturneLive.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		88AFE03C7A4301C8EFAD8400 /* Watch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Watch.entitlements; sourceTree = "<group>"; };
+		A566C6426B65BEA3826D675E /* Moon.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = Moon.png; sourceTree = "<group>"; };
+		AA38B15D8CC0B5612BDD01E3 /* Nocturne.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nocturne.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB6FF516A6DFB0506FC3BC17 /* Tide.c */ = {isa = PBXFileReference; includeInIndex = 1; path = Tide.c; sourceTree = "<group>"; };
+		B181BFE8D516C10518758978 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C5825693325CBF85549AC825 /* LivePlanet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LivePlanet.swift; sourceTree = "<group>"; };
+		C5FACD2BE9CE823B87C1DF30 /* Link.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Link.swift; sourceTree = "<group>"; };
+		DC1FA4E3C1391A6846C171A1 /* Player.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		E7938CFE1E626E2671FA408F /* GuidanceView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GuidanceView.swift; sourceTree = "<group>"; };
+		E83571A512CDD1EDA7ACEDB6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		ED7498EF067AB4F6D9AEBE36 /* PlanetActivity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlanetActivity.swift; sourceTree = "<group>"; };
+		EDFC092D02B28FB9851AB8AD /* WatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
+		EFEBF8BC1A6F6630A21F97A8 /* Panels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Panels.swift; sourceTree = "<group>"; };
+		F89BACD846E23161C31DEA60 /* Night.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Night.swift; sourceTree = "<group>"; };
+		F902B3CD6F76CB9556E2BDDF /* Tide.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = Tide.h; sourceTree = "<group>"; };
+		F95ABDBEE8944D44A50092ED /* Nocturne.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Nocturne.entitlements; sourceTree = "<group>"; };
+		F9876701ACA00AE6402026E8 /* NocturneLive.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NocturneLive.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1CDEFC66ED9645B6EBD8955B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BC17214797F3DA6AF6407EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD539F68C7BF3B8A3FA751D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2474FE71138C22EA61FA7CF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18A903BE373B82135F539B47 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3C8E167D99292070FF49EBD4 /* iOS */,
+				A535034AFF4298B884FA8D38 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		31B3FCD92B0479C760B78846 = {
+			isa = PBXGroup;
+			children = (
+				AB42058056D5BE4D9B1E5009 /* Products */,
+				18A903BE373B82135F539B47 /* Frameworks */,
+				A520AF34B1D3BACE1B012B4E /* Nocturne */,
+				649ADB5C0D08FE46FD8655EC /* Shared */,
+				FB971AAB442E17165A1CFCBA /* Watch */,
+				3F4E950D21D24100EBEF210D /* Island */,
+			);
+			sourceTree = "<group>";
+		};
+		3C8E167D99292070FF49EBD4 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				E83571A512CDD1EDA7ACEDB6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		3F4E950D21D24100EBEF210D /* Island */ = {
+			isa = PBXGroup;
+			children = (
+				B181BFE8D516C10518758978 /* Info.plist */,
+				F9876701ACA00AE6402026E8 /* NocturneLive.swift */,
+			);
+			name = Island;
+			path = Island;
+			sourceTree = "<group>";
+		};
+		649ADB5C0D08FE46FD8655EC /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				21CE717880D8E44450982094 /* Guide.swift */,
+				6BD0AFB61630D69BFB65700E /* HealthFeed.swift */,
+				C5FACD2BE9CE823B87C1DF30 /* Link.swift */,
+				ED7498EF067AB4F6D9AEBE36 /* PlanetActivity.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A520AF34B1D3BACE1B012B4E /* Nocturne */ = {
+			isa = PBXGroup;
+			children = (
+				78677637B68E7CB071D224DF /* Assets.xcassets */,
+				5B0E57AEC2AE592783910109 /* Info.plist */,
+				A566C6426B65BEA3826D675E /* Moon.png */,
+				F89BACD846E23161C31DEA60 /* Night.swift */,
+				EFEBF8BC1A6F6630A21F97A8 /* Panels.swift */,
+				DC1FA4E3C1391A6846C171A1 /* Player.swift */,
+				6A903A7313FD6EF651F36D95 /* PlayerView.swift */,
+				6B443DA4749F420696B96F60 /* Sky.swift */,
+				AB6FF516A6DFB0506FC3BC17 /* Tide.c */,
+				F902B3CD6F76CB9556E2BDDF /* Tide.h */,
+				F95ABDBEE8944D44A50092ED /* Nocturne.entitlements */,
+				E7938CFE1E626E2671FA408F /* GuidanceView.swift */,
+				639CCBA0FFB8C35B40499777 /* PlaybackLog.swift */,
+				C5825693325CBF85549AC825 /* LivePlanet.swift */,
+				1BC26142483AD0B5C7D14DA8 /* ReplayView.swift */,
+			);
+			name = Nocturne;
+			path = Nocturne;
+			sourceTree = "<group>";
+		};
+		A535034AFF4298B884FA8D38 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				67A7C9D4908F77DABEB8C31C /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		AB42058056D5BE4D9B1E5009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA38B15D8CC0B5612BDD01E3 /* Nocturne.app */,
+				4588C058EA64EC697FA263DF /* NocturneWatch.app */,
+				865ECDB99F2749CEA3A22F38 /* NocturneLive.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FB971AAB442E17165A1CFCBA /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				EDFC092D02B28FB9851AB8AD /* WatchApp.swift */,
+				5814FE745BC7EBD84940211F /* Assets.xcassets */,
+				287ADD016C9843EE60F58BD9 /* Info.plist */,
+				88AFE03C7A4301C8EFAD8400 /* Watch.entitlements */,
+			);
+			name = Watch;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2BDB73CDE7355BC75E1EAA77 /* NocturneLive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A2947611D803C64D25A7D14 /* Build configuration list for PBXNativeTarget "NocturneLive" */;
+			buildPhases = (
+				8EACCDE5381070B64CF1A922 /* Sources */,
+				FAD539F68C7BF3B8A3FA751D /* Frameworks */,
+				C3A55696EDC19A46EFDA0ECC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NocturneLive;
+			productName = NocturneLive;
+			productReference = 865ECDB99F2749CEA3A22F38 /* NocturneLive.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		41EC2F604DA9B361FF992A1D /* NocturneWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B317B5C85B8C78AD444E9C05 /* Build configuration list for PBXNativeTarget "NocturneWatch" */;
+			buildPhases = (
+				6FA5E2799EBC44EEDA2D8675 /* Sources */,
+				1CDEFC66ED9645B6EBD8955B /* Frameworks */,
+				5115BE7756F5D548A5679752 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NocturneWatch;
+			productName = NocturneWatch;
+			productReference = 4588C058EA64EC697FA263DF /* NocturneWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A134DC6F420B5CF08D6C2481 /* Nocturne */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA38ABB73A682BF63C27778A /* Build configuration list for PBXNativeTarget "Nocturne" */;
+			buildPhases = (
+				AB883FAA72AE19F617E5DF0F /* Sources */,
+				3BC17214797F3DA6AF6407EB /* Frameworks */,
+				C19E483B3E6F0BDC5D574485 /* Resources */,
+				428C6A962EB79EC3C080A6B4 /* Embed Watch Content */,
+				F8A39CC3A0866D138A69071B /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				136514CAEE280EFBC4F3B975 /* PBXTargetDependency */,
+				23CA292D30FFA24213462EE9 /* PBXTargetDependency */,
+			);
+			name = Nocturne;
+			productName = Nocturne;
+			productReference = AA38B15D8CC0B5612BDD01E3 /* Nocturne.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CB6DCEC476D2D1C625F8E71F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = D13E40EB71426476F2579706 /* Build configuration list for PBXProject "Nocturne" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 31B3FCD92B0479C760B78846;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = AB42058056D5BE4D9B1E5009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A134DC6F420B5CF08D6C2481 /* Nocturne */,
+				41EC2F604DA9B361FF992A1D /* NocturneWatch */,
+				2BDB73CDE7355BC75E1EAA77 /* NocturneLive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5115BE7756F5D548A5679752 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC564E391484359FCE20E098 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C19E483B3E6F0BDC5D574485 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E84194CE99F1284F55402B2F /* Assets.xcassets in Resources */,
+				18EAAAC20404D617715601BB /* Moon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3A55696EDC19A46EFDA0ECC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6FA5E2799EBC44EEDA2D8675 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E108E79D19EC3CF9AAD0A24A /* Guide.swift in Sources */,
+				DB91C9D4EFA8244F9C6E0D14 /* HealthFeed.swift in Sources */,
+				99C8C0372AD0F2AD40233B78 /* Link.swift in Sources */,
+				12B4FD435978A4B107ED3976 /* WatchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EACCDE5381070B64CF1A922 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6824341D065206B493538688 /* NocturneLive.swift in Sources */,
+				F31B3E749C9741B30F638C47 /* PlanetActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB883FAA72AE19F617E5DF0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AA56B0ED7A5E40E0BCB85A4 /* Night.swift in Sources */,
+				AABAA3A1B99E7EEB9894D9EB /* Panels.swift in Sources */,
+				8899A4A765DC23D17DE555F2 /* Player.swift in Sources */,
+				3C6BC1A8B8E0AC8C2A57649E /* PlayerView.swift in Sources */,
+				424A2556E266B5852E4A5DCF /* Sky.swift in Sources */,
+				9DE7AAA9100222B1F5950D1A /* Tide.c in Sources */,
+				4C3E21DFB7016945BE6A6808 /* Guide.swift in Sources */,
+				ED67FB7E04E6D8BA35B375B8 /* HealthFeed.swift in Sources */,
+				8141244C174659A04C178F0B /* Link.swift in Sources */,
+				4DF631D8351439F4CB70F62E /* GuidanceView.swift in Sources */,
+				C675A9851B81AEEF6AD1F116 /* PlanetActivity.swift in Sources */,
+				858AF414CA3427CE3628AABB /* PlaybackLog.swift in Sources */,
+				6E315EFF88FE0D8E5CF71BFF /* LivePlanet.swift in Sources */,
+				85708B9B8B306A6DB4A5AE4C /* ReplayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		136514CAEE280EFBC4F3B975 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NocturneWatch;
+			target = 41EC2F604DA9B361FF992A1D /* NocturneWatch */;
+			targetProxy = D745BDCCCD4FE5893307F657 /* PBXContainerItemProxy */;
+		};
+		23CA292D30FFA24213462EE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NocturneLive;
+			target = 2BDB73CDE7355BC75E1EAA77 /* NocturneLive */;
+			targetProxy = 9E6224A60D2CE479EC12BB27 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01669555DCE1B809F77C8007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = Watch/Watch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID).watchkitapp";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		066F5C414302A7CE4087585B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Nocturne/Nocturne.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Nocturne/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Nocturne/Tide.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		07B7A7AC2DBA1D084AD12969 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = Watch/Watch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID).watchkitapp";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		0D0957EE59BBFD65C4B09E6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Nocturne/Nocturne.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Nocturne/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Nocturne/Tide.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0D480FC0DD45AB10D38AFDC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				NOCTURNE_APP_ID = com.gushi.nocturne;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2A133A2E2B59D413B5488D7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				NOCTURNE_APP_ID = com.gushi.nocturne;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B845F151A98865A17DA67F27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Island/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID).live";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D2143CC16C7FEC55EA7A6027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Island/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(NOCTURNE_APP_ID).live";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6A2947611D803C64D25A7D14 /* Build configuration list for PBXNativeTarget "NocturneLive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2143CC16C7FEC55EA7A6027 /* Release */,
+				B845F151A98865A17DA67F27 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B317B5C85B8C78AD444E9C05 /* Build configuration list for PBXNativeTarget "NocturneWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07B7A7AC2DBA1D084AD12969 /* Release */,
+				01669555DCE1B809F77C8007 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA38ABB73A682BF63C27778A /* Build configuration list for PBXNativeTarget "Nocturne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D0957EE59BBFD65C4B09E6A /* Release */,
+				066F5C414302A7CE4087585B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D13E40EB71426476F2579706 /* Build configuration list for PBXProject "Nocturne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D480FC0DD45AB10D38AFDC9 /* Debug */,
+				2A133A2E2B59D413B5488D7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CB6DCEC476D2D1C625F8E71F /* Project object */;
+}
